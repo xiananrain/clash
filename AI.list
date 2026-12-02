@@ -5,6 +5,7 @@ DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,Claude
 
 # 域名后缀匹配
+DOMAIN-SUFFIX,codebuddy.ai
 DOMAIN-SUFFIX,z.ai
 DOMAIN-SUFFIX,workbuddy.ai
 DOMAIN-SUFFIX,hotmail.com
