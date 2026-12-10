@@ -2506,6 +2506,8 @@ DOMAIN-SUFFIX,claw.cloud
 DOMAIN-SUFFIX,binpay.cc
 DOMAIN-SUFFIX,gofundme.com
 DOMAIN-SUFFIX,nvidia.com
+DOMAIN-SUFFIX,amd.com
+DOMAIN-SUFFIX,swisstransfer.com
 
 IP-CIDR,8.8.8.8/32,no-resolve
 IP-CIDR,8.8.4.4/32,no-resolve
