@@ -8,6 +8,7 @@ IP-CIDR,88.82.0.0/19
 # CMLinkUK EE
 IP-CIDR,46.68.0.0/17
 # Giffgaff
+DOMAIN-SUFFIX, giffgaff.com
 IP-CIDR,87.194.0.0/16
 DOMAIN-KEYWORD, mcc234
 # 沃达丰
