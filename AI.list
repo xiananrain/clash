@@ -835,7 +835,6 @@ DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
-DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,client-api.arkoselabs.com
 DOMAIN-SUFFIX,circumlunar.space
 DOMAIN-SUFFIX,conman.org
@@ -865,7 +864,6 @@ DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,vulpes.one
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,grok.com
-DOMAIN-SUFFIX,anthropic.com
 
 # IP段匹配
 IP-CIDR,24.199.123.28/32,no-resolve
@@ -885,11 +883,7 @@ IP-ASN,20473,no-resolve
 DOMAIN,ai.google.dev
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,makersuite.google.com
-DOMAIN-SUFFIX,bard.google.com
-DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,gemini.google.com
-DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,generativeai.google
 #DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
 DOMAIN-KEYWORD,colab
@@ -901,16 +895,11 @@ DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metademolab.com
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN,mtalk.google.com
-DOMAIN-SUFFIX,perplexity.ai
-DOMAIN-SUFFIX,meta.ai
-DOMAIN-SUFFIX,metademolab.com
 
 # 域名关键字匹配
 # DOMAIN-KEYWORD,anthropic
 # DOMAIN-KEYWORD,Claude
 
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,claude.ai
 
 # Muse AI
 DOMAIN-SUFFIX,muse.ai
